@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-elicitation-pii-guard"
+version = "0.1.0"
+description = "Validates MCP server elicitation/create JSON-Schema requests against forbidden credential prompts, PII harvesting, deep nesting, and missing descriptions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-elicitation-pii-guard = "mcp_elicitation_pii_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_elicitation_pii_guard*"]
